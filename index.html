@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- tailwind css -->
+    <link rel="stylesheet" href="./src/output.css">
+    <!-- fontawesome icons -->
+    <script src="https://kit.fontawesome.com/cd231dce85.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- Login Form -->
+
+
+    <main>
+        <section id="login-section"
+            class="bg-[url(../img/bg-img.svg)] h-screen flex items-center justify-center bg-no-repeat bg-center bg-cover">
+            <form class="bg-white p-10 rounded-2xl shadow-lg">
+                <!-- heading -->
+                <h1 class="text-center text-3xl font-extrabold mb-8">Login</h1>
+                <!-- input -->
+                <div>
+                    <label class="w-full text-xs mb-4" for="username">User Name</label>
+                    <div id="username-input" class="border-b-[1px] border-gray-300 mb-4">
+                        <i class="fa-solid fa-user text-sm text-gray-500"></i><input
+                            class="text-sm p-2 border-none focus:outline-none" type="text" placeholder="Your user name"
+                            id="username">
+                    </div>
+                </div>
+                <div>
+                    <label class="w-full text-xs mb-4" for="user-password">User Password</label>
+                    <div id="user-pass-input" class="border-b-[1px] border-gray-300 mb-4">
+                        <i class="fa-solid fa-lock text-gray-500 text-sm"></i><input
+                            class="text-sm p-2 border-none focus:outline-none text-gray-500" type="password"
+                            placeholder="Your password" id="user-password">
+                    </div>
+                </div>
+                <div id="forgot-password" class="flex justify-end">
+                    <a class="text-xs text-gray-800 hover:text-gray-900" href="#">Forgot Password?</a>
+                </div>
+                <div id="login-btn" class="mt-8">
+                    <input
+                        class="w-full text-center font-semibold bg-gradient-to-r from-[#0072f5] via-[#3b6ece] to-[#07376F] text-white rounded-4xl text-[18px] p-2 cursor-pointer uppercase tracking-[1px] "
+                        type="submit" value="Login">
+                </div>
+                <!-- sign up using -->
+                <div id="sign-up" class="text-center text-xs mt-4 hover:text-[#000] text-gray-700">
+                    <a href="#">Sign Up Using</a>
+                </div>
+                <div id="use-social-login" class="text-center mt-6 flex items-center justify-center gap-3">
+                    <a class="flex items-center justify-center p-4 bg-[#395693] text-white rounded-full w-[20px] h-[20px]"
+                        href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a class="flex items-center justify-center p-4 bg-[#1D9BEB] text-white rounded-full w-[20px] h-[20px]"
+                        href="#"><i class="block fa-brands fa-twitter"></i></a>
+                    <a class="flex items-center justify-center p-4 bg-[#D43F2E] text-white rounded-full w-[20px] h-[20px]"
+                        href="#"><i class="block fa-brands fa-google"></i></a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>
